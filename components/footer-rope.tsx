@@ -3,8 +3,8 @@
 import { useEffect, useRef, type PointerEvent } from 'react'
 
 const WIDTH = 520
-const POINTS = 41
-const restY = (x: number) => 76 + 22 * Math.sin((x / WIDTH) * Math.PI * 2 - 0.8) + 9 * Math.sin((x / WIDTH) * Math.PI * 4)
+const POINTS = 65
+const restY = (x: number) => 76 + 24 * Math.sin((x / WIDTH) * Math.PI * 6 - 0.8) + 5 * Math.sin((x / WIDTH) * Math.PI * 12)
 const initialPoints = () => Array.from({ length: POINTS }, (_, index) => ({ x: index * WIDTH / (POINTS - 1), offset: 0, velocity: 0 }))
 type RopePoint = ReturnType<typeof initialPoints>[number]
 

@@ -54,14 +54,25 @@ export function LandingFooter() {
       </div>
       <div className="landing-shell landing-footer-grid">
         <div className="landing-footer-brand"><Link href="/" className="landing-wordmark" aria-label="Himalayan Zen home"><CompanyLogo className="landing-footer-logo" /></Link><p>Premier Western and Himalayan mountaineering outfitter. Guided by Everest summiteers, built for climbers seeking genuine adventure and a higher perspective.</p><div className="landing-socials"><a href="https://instagram.com" aria-label="Instagram">IG</a><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://youtube.com" aria-label="YouTube">YT</a><a href="mailto:himalayan.zen.adventure@gmail.com" aria-label="Email">@</a></div></div>
-        <div className="landing-footer-column"><h3>EXPEDITIONS</h3><Link href="/expeditions/everest">Mt. Everest 8848m</Link><Link href="/expeditions">Kanchenjunga 8586m</Link><Link href="/expeditions">Makalu 8485m</Link><Link href="/expeditions">Manaslu Circuit</Link><Link href="/expeditions">Labuche Peak Climb</Link></div>
         <div className="landing-footer-column"><h3>TREKS &amp; KORA</h3><Link href="/expeditions#expedition-grid">Everest Base Camp</Link><Link href="/expeditions#expedition-grid">Gokyo Ri Lakes</Link><Link href="/expeditions#expedition-grid">Annapurna Sanctuary</Link><Link href="/expeditions#expedition-grid">Mount Kailash Yatra</Link><Link href="/expeditions#expedition-grid">Langtang Gosaikunda</Link></div>
         <div className="landing-footer-column"><h3>COURSES &amp; US</h3><Link href="/courses">Mt. Hood Preparation</Link><Link href="/courses">Alpine Glacier Skills</Link><Link href="/courses">High-Altitude Prep</Link><Link href="/courses">Portland Gear Audits</Link><Link href="/courses">Private Guiding</Link></div>
         <div className="landing-footer-column landing-hq"><h3>HQ BASES</h3><strong>PORTLAND, OREGON</strong><span>97220, United States</span><strong>KATHMANDU, NEPAL</strong><span>Thamel Outfitter Station</span><a href="tel:+15039982034"><Phone size={12} /> +1-503-998-2034</a></div>
       </div>
       <div className="landing-shell landing-legal"><span>© 2024–2026 Himalayan Zen Adventure Treks LLC. All Rights Reserved.</span><div><Link href="/">Privacy Policy</Link><Link href="/">Expedition Terms</Link><Link href="/">Leave No Trace</Link></div></div>
-      <div className="footer-landscape" aria-hidden="true">
-        <Image src="/footer-yeti-himalaya.png" alt="" width={1584} height={672} sizes="100vw" />
+      <div className="footer-landscape">
+        <div className="footer-peak-intro"><span>THE HIGH HIMALAYA</span><p>CHOOSE YOUR NEXT PEAK <span aria-hidden="true">↗</span></p><small>AN ILLUSTRATED GUIDE · NOT TO SCALE</small></div>
+        <div className="footer-peak-scroll" role="region" aria-label="Mountain panorama, scroll horizontally to explore" tabIndex={0}>
+          <div className="footer-peak-map">
+            <nav className="footer-peaks" aria-label="Explore mountain expeditions">
+              <Link className="footer-peak footer-peak-lobuche" href="/expeditions"><strong>LOBUCHE</strong><span>PEAK CLIMB</span></Link>
+              <Link className="footer-peak footer-peak-manaslu" href="/expeditions"><strong>MANASLU</strong><span>8,163 M</span></Link>
+              <Link className="footer-peak footer-peak-everest" href="/expeditions/everest"><strong>MT. EVEREST</strong><span>8,848 M</span></Link>
+              <Link className="footer-peak footer-peak-makalu" href="/expeditions"><strong>MAKALU</strong><span>8,485 M</span></Link>
+              <Link className="footer-peak footer-peak-kanchenjunga" href="/expeditions"><strong>KANCHENJUNGA</strong><span>8,586 M</span></Link>
+            </nav>
+            <Image src="/footer-yeti-peaks.png" alt="" width={1376} height={768} sizes="(max-width: 700px) 760px, 100vw" />
+          </div>
+        </div>
       </div>
     </footer>
   )
