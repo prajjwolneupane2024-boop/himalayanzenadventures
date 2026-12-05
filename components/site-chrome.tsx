@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Phone, Pickaxe, Search } from 'lucide-react'
+import { FooterRope } from '@/components/footer-rope'
 
 const COMPANY_LOGO_SOURCE = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/HZEN_LOGO-py7KvtqWogLVOUJeWHq73F5oXpWkow.png'
 
@@ -49,9 +50,7 @@ export function LandingFooter() {
           <p>Wherever your next trail leads, we&apos;re here to help you find your way.</p>
           <Link href="/inquire" className="footer-ascent-link">TALK TO A GUIDE <ArrowRight size={16} aria-hidden="true" /></Link>
         </div>
-        <svg className="footer-rope" viewBox="0 0 520 150" fill="none" aria-hidden="true" focusable="false" preserveAspectRatio="none">
-          <path d="M2 102 C64 95 79 24 139 36 C196 48 165 129 231 126 C293 123 279 43 341 42 C402 41 421 102 518 72" pathLength="1" />
-        </svg>
+        <FooterRope />
       </div>
       <div className="landing-shell landing-footer-grid">
         <div className="landing-footer-brand"><Link href="/" className="landing-wordmark" aria-label="Himalayan Zen home"><CompanyLogo className="landing-footer-logo" /></Link><p>Premier Western and Himalayan mountaineering outfitter. Guided by Everest summiteers, built for climbers seeking genuine adventure and a higher perspective.</p><div className="landing-socials"><a href="https://instagram.com" aria-label="Instagram">IG</a><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://youtube.com" aria-label="YouTube">YT</a><a href="mailto:himalayan.zen.adventure@gmail.com" aria-label="Email">@</a></div></div>
@@ -62,7 +61,7 @@ export function LandingFooter() {
       </div>
       <div className="landing-shell landing-legal"><span>© 2024–2026 Himalayan Zen Adventure Treks LLC. All Rights Reserved.</span><div><Link href="/">Privacy Policy</Link><Link href="/">Expedition Terms</Link><Link href="/">Leave No Trace</Link></div></div>
       <div className="footer-landscape" aria-hidden="true">
-        <Image src="/footer-himalaya.png" alt="" width={1584} height={672} sizes="100vw" />
+        <Image src="/footer-yeti-himalaya.png" alt="" width={1584} height={672} sizes="100vw" />
       </div>
     </footer>
   )
