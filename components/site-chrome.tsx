@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowRight, Phone, Search } from 'lucide-react'
+import { ArrowRight, Phone, Pickaxe, Search } from 'lucide-react'
+import { FooterRope } from '@/components/footer-rope'
 
 const COMPANY_LOGO_SOURCE = 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/HZEN_LOGO-py7KvtqWogLVOUJeWHq73F5oXpWkow.png'
 
@@ -40,12 +41,33 @@ export function SiteFooter() {
 export function LandingFooter() {
   return (
     <footer className="landing-footer">
-      <div className="landing-shell landing-footer-grid">
-        <div className="landing-footer-brand"><Link href="/" className="landing-wordmark" aria-label="Himalayan Zen home"><CompanyLogo className="landing-footer-logo" /></Link><p>Premier Western and Himalayan mountaineering outfitter. Guided by Everest summiteers, built for climbers seeking genuine adventure and a higher perspective.</p><div className="landing-socials"><a href="https://instagram.com" aria-label="Instagram">IG</a><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://youtube.com" aria-label="YouTube">YT</a><a href="mailto:himalayan.zen.adventure@gmail.com" aria-label="Email">@</a></div></div>
-        <div className="landing-footer-column"><h3>EXPEDITIONS</h3><Link href="/expeditions/everest">Mt. Everest 8848m</Link><Link href="/expeditions">Kanchenjunga 8586m</Link><Link href="/expeditions">Makalu 8485m</Link><Link href="/expeditions">Manaslu Circuit</Link><Link href="/expeditions">Labuche Peak Climb</Link></div>
-        <div className="landing-footer-column"><h3>TREKS &amp; KORA</h3><Link href="/expeditions#expedition-grid">Everest Base Camp</Link><Link href="/expeditions#expedition-grid">Gokyo Ri Lakes</Link><Link href="/expeditions#expedition-grid">Annapurna Sanctuary</Link><Link href="/expeditions#expedition-grid">Mount Kailash Yatra</Link><Link href="/expeditions#expedition-grid">Langtang Gosaikunda</Link></div>
-        <div className="landing-footer-column"><h3>COURSES &amp; US</h3><Link href="/courses">Mt. Hood Preparation</Link><Link href="/courses">Alpine Glacier Skills</Link><Link href="/courses">High-Altitude Prep</Link><Link href="/courses">Portland Gear Audits</Link><Link href="/courses">Private Guiding</Link></div>
-        <div className="landing-footer-column landing-hq"><h3>HQ BASES</h3><strong>PORTLAND, OREGON</strong><span>97220, United States</span><strong>KATHMANDU, NEPAL</strong><span>Thamel Outfitter Station</span><a href="tel:+15039982034"><Phone size={12} /> +1-503-998-2034</a></div>
+      <div className="landing-shell footer-ascent-intro">
+        <div>
+          <span className="footer-ascent-eyebrow"><Pickaxe size={16} aria-hidden="true" /> THE JOURNEY CONTINUES</span>
+          <h2>THE MOUNTAINS<br /><span>ARE CALLING.</span></h2>
+        </div>
+        <div className="footer-ascent-invitation">
+          <p>Wherever your next trail leads, we&apos;re here to help you find your way.</p>
+          <Link href="/inquire" className="footer-ascent-link">TALK TO A GUIDE <ArrowRight size={16} aria-hidden="true" /></Link>
+        </div>
+        <FooterRope />
+      </div>
+      <div className="footer-landscape">
+        <div className="landing-shell footer-peak-intro"><span>THE HIMALAYA, IMAGINED</span><p>CHOOSE YOUR NEXT PEAK <span aria-hidden="true">↗</span></p><small>AN ILLUSTRATED COLLECTION OF HIMALAYAN SUMMITS</small></div>
+        <nav className="footer-summit-nav" aria-label="Explore mountain expeditions">
+          <Link className="footer-summit footer-summit-everest" href="/expeditions/everest"><strong>MT. EVEREST</strong><span>8,848.86 M</span></Link>
+          <Link className="footer-summit footer-summit-annapurna" href="/expeditions"><strong>ANNAPURNA</strong><span>8,091 M</span></Link>
+          <Link className="footer-summit footer-summit-fishtail" href="/expeditions"><strong>FISHTAIL</strong><span>6,993 M</span></Link>
+          <Link className="footer-summit footer-summit-kanchenjunga" href="/expeditions"><strong>KANCHENJUNGA</strong><span>8,586 M</span></Link>
+          <Link className="footer-summit footer-summit-island" href="/expeditions"><strong>ISLAND PEAK</strong><span>6,189 M</span></Link>
+          <Link className="footer-summit footer-summit-amadablam" href="/expeditions"><strong>AMA DABLAM</strong><span>6,812 M</span></Link>
+        </nav>
+        <div className="landing-shell landing-footer-grid border border-[var(--footer-line)] bg-[var(--footer-ink)] text-[var(--footer-muted)] shadow-[0_0_0_12px_var(--footer-ink)] outline outline-1 outline-offset-[12px] outline-[var(--footer-line)]">
+          <div className="landing-footer-brand"><Link href="/" className="landing-wordmark" aria-label="Himalayan Zen home"><CompanyLogo className="landing-footer-logo" /></Link><p>Small-team Himalayan adventures, guided with care from Portland to Kathmandu.</p><div className="landing-socials"><a href="https://instagram.com" aria-label="Instagram">IG</a><a href="https://facebook.com" aria-label="Facebook">f</a><a href="https://youtube.com" aria-label="YouTube">YT</a><a href="mailto:himalayan.zen.adventure@gmail.com" aria-label="Email">@</a></div></div>
+          <div className="landing-footer-column"><h3>TREKS &amp; KORA</h3><Link href="/expeditions#expedition-grid">Everest Base Camp</Link><Link href="/expeditions#expedition-grid">Gokyo Ri Lakes</Link><Link href="/expeditions#expedition-grid">Annapurna Sanctuary</Link><Link href="/expeditions#expedition-grid">Mount Kailash Yatra</Link><Link href="/expeditions#expedition-grid">Langtang Gosaikunda</Link></div>
+          <div className="landing-footer-column"><h3>COURSES &amp; US</h3><Link href="/courses">Mt. Hood Preparation</Link><Link href="/courses">Alpine Glacier Skills</Link><Link href="/courses">High-Altitude Prep</Link><Link href="/courses">Portland Gear Audits</Link><Link href="/courses">Private Guiding</Link></div>
+          <div className="landing-footer-column landing-hq"><h3>HQ BASES</h3><strong>PORTLAND, OREGON</strong><span>97220, United States</span><strong>KATHMANDU, NEPAL</strong><span>Thamel Outfitter Station</span><a href="tel:+15039982034"><Phone size={12} /> +1-503-998-2034</a></div>
+        </div>
       </div>
       <div className="landing-shell landing-legal"><span>© 2024–2026 Himalayan Zen Adventure Treks LLC. All Rights Reserved.</span><div><Link href="/">Privacy Policy</Link><Link href="/">Expedition Terms</Link><Link href="/">Leave No Trace</Link></div></div>
     </footer>
