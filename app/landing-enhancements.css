@@ -103,7 +103,7 @@
 .footer-rope-body{stroke:var(--footer-blue);stroke-width:5}
 .footer-rope-weave{stroke:var(--footer-white);stroke-width:1.5;stroke-dasharray:2 6;opacity:.8}
 .footer-rope .footer-rope-hit{stroke:transparent;stroke-width:38;pointer-events:stroke}
-.landing-footer-grid{position:relative;z-index:1;width:min(1100px,88%);grid-template-columns:1.4fr repeat(2,1fr) 1.1fr;gap:24px;padding:14px 20px;border:1px solid var(--footer-line);background:rgba(12,27,45,.88)}
+.landing-footer-grid{position:relative;z-index:1;width:min(1100px,88%);grid-template-columns:1.4fr repeat(2,1fr) 1.1fr;gap:24px;padding:14px 20px}
 .landing-footer-logo{width:125px;height:54px}
 .landing-footer-brand>p{max-width:275px;margin:7px 0 10px;font:400 14px/1.4 var(--landing-body)}
 .landing-socials{gap:8px;color:var(--footer-white);font-size:12px;font-weight:600}
